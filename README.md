@@ -76,7 +76,8 @@ I'm a **Full Stack Web Developer** passionate about building **scalable, high-pe
       <td>Full Stack Web App</td>
       <td>React, Redux Toolkit, Express, MongoDB</td>
       <td><a href="https://github.com/Mahabub2030/-Wallet-Client">GitHub</a></td>
-      <td><a href="https://wallet-client-one.vercel.app/">Live</a></td>
+      <td><a href="https://dw-money-control-app.vercel.app">Live</a></td>
+      
       <td>Active</td>
     </tr>
     <tr>
@@ -103,7 +104,7 @@ I'm a **Full Stack Web Developer** passionate about building **scalable, high-pe
       <td>Front End</td>
       <td>HTML, CSS, JavaScript</td>
       <td><a href="https://github.com/Mahabub2030/Food-">GitHub</a></td>
-      <td><a href="https://mahabub2030.github.io/Food-/">Live</a></td>
+      <td><a href="https://ems-grounds-landscaping.vercel.app">Live</a></td>
       <td>Completed</td>
     </tr>
   </tbody>
