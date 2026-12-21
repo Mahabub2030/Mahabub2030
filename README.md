@@ -159,20 +159,20 @@ I'm a **Full Stack Web Developer** passionate about building **scalable, high-pe
 <table width="100%">
   <thead>
     <tr>
-      <th width="3%">#</th>
-      <th width="15%" align="left">Project</th>
-      <th width="10%" align="left">Type</th>
+      <th width="4%">#</th>
+      <th width="16%" align="left">Project</th>
+      <th width="12%" align="left">Type</th>
       <th width="24%" align="left">Details</th>
       <th width="20%" align="left">Tech Stack</th>
-      <th width="18%" align="center">Links</th>
-      <th width="10%" align="center">Status</th>
+      <th width="15%" align="center">Links</th>
+      <th width="9%" align="center">Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td align="center">1</td>
       <td><b>Employee Management System</b></td>
-      <td>Full Stack Web App</td>
+      <td>Full&nbsp;Stack</td>
       <td>Manage employee records and internal workflows</td>
       <td>React, Node.js, MongoDB, Tailwind</td>
       <td align="center">
@@ -184,7 +184,7 @@ I'm a **Full Stack Web Developer** passionate about building **scalable, high-pe
     <tr>
       <td align="center">2</td>
       <td><b>Digital Wallet System</b></td>
-      <td>Full Stack Web App</td>
+      <td>Full&nbsp;Stack</td>
       <td>Secure wallet with authentication and transaction management</td>
       <td>React, Redux Toolkit, Express, MongoDB</td>
       <td align="center">
@@ -196,7 +196,7 @@ I'm a **Full Stack Web Developer** passionate about building **scalable, high-pe
     <tr>
       <td align="center">3</td>
       <td><b>Travel Buddy & Meetup</b></td>
-      <td>Full Stack Web App</td>
+      <td>Full&nbsp;Stack</td>
       <td>Connect travelers and organize meetups</td>
       <td>Next.js, Tailwind, ShadcnUI, Prisma, PostgreSQL</td>
       <td align="center">
@@ -208,7 +208,7 @@ I'm a **Full Stack Web Developer** passionate about building **scalable, high-pe
     <tr>
       <td align="center">4</td>
       <td><b>Attendance Sheet</b></td>
-      <td>Utility App</td>
+      <td>Utility&nbsp;App</td>
       <td>Generate printable attendance sheets and export to PDF</td>
       <td>HTML, JavaScript, Tailwind, html2pdf</td>
       <td align="center">
@@ -220,7 +220,7 @@ I'm a **Full Stack Web Developer** passionate about building **scalable, high-pe
     <tr>
       <td align="center">5</td>
       <td><b>Foods</b></td>
-      <td>Front End</td>
+      <td>Front&nbsp;End</td>
       <td>Responsive food website focused on clean UI</td>
       <td>HTML, CSS, JavaScript</td>
       <td align="center">
